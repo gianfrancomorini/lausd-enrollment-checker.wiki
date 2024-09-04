@@ -7,10 +7,12 @@ A user-friendly tool to help parents easily check when their child is eligible f
 ⏳ Quick and Easy: Input your child’s birthday, and the tool will instantly tell you which programs are open for them.
 🔍 Accurate Data: Using up-to-date LAUSD guidelines to ensure accurate results.
 📱 Mobile Friendly: Fully responsive for easy use on any device.
+
 **How It Works 🚀**
 Input your child’s birth date into the simple form.
 Receive a list of programs and dates they are eligible for based on LAUSD enrollment criteria.
 Explore the recommended programs and plan ahead!
+
 **Getting Started 🛠️**
 1. Clone the Repository 📂
 bash
@@ -62,6 +64,7 @@ Copy code
     "Pre-Kindergarten (August 2023)"
   ]
 }
+
 **Built With 🛠️**
 Flask: Lightweight web framework for Python
 Python: Core language used
@@ -79,6 +82,7 @@ Create a new branch (git checkout -b feature-branch).
 Commit your changes (git commit -m 'Add cool feature').
 Push to the branch (git push origin feature-branch).
 Create a pull request.
+
 **License **📄
 This project is licensed under the MIT License – see the LICENSE file for details.
 
